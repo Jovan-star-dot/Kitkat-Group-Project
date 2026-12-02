@@ -1,0 +1,26 @@
+[
+  {
+    "id": "S-A",
+    "citation": "Yao et al., ReAct: Synergizing Reasoning and Acting in Language Models, arXiv:2210.03629",
+    "dates": "v1 submitted 2022-10-06; later revision 2023-03-10 (ICLR 2023)",
+    "type": "Original research preprint (historical)",
+    "claim": "Proposes prompting language models to interleave reasoning traces with task-specific actions (e.g., calls to an external information source), evaluated on research benchmarks such as question answering, fact verification and simulated interactive decision-making tasks.",
+    "limit": "Historical research capability and lineage only. Not retail operations, not current market maturity, diffusion, vendor performance or local value. Abstract not re-opened in this run (arxiv.org unreachable from the execution environment); claim restricted to well-known bibliographic content."
+  },
+  {
+    "id": "S-B",
+    "citation": "Brohan et al., RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control, arXiv:2307.15818",
+    "dates": "submitted 2023-07-28",
+    "type": "Original research preprint (historical)",
+    "claim": "Reports vision-language-action models that co-train vision-language models on web-scale data and robot trajectory data, expressing robot actions as tokens, and reports improved generalization in real-robot manipulation trials.",
+    "limit": "Adjacent lineage only: the evaluated robot was not a humanoid and trials were research lab tasks, not university supply-bin handling, sustained operation or market uptake. Abstract not re-opened in this run (arxiv.org unreachable); claim restricted to well-known bibliographic content."
+  },
+  {
+    "id": "S-C",
+    "citation": "Peruzzo et al., A variational eigenvalue solver on a quantum processor, arXiv:1304.3061; Nature Communications 5, 4213 (2014)",
+    "dates": "submitted 2013-04-10; journal publication 2014",
+    "type": "Original research (historical)",
+    "claim": "Introduces a hybrid quantum-classical variational eigensolver approach and demonstrates it on a small photonic quantum processor for a small molecular ground-state energy calculation.",
+    "limit": "Historical small-scale demonstration only. Does not establish present advantage over classical methods, current hardware cost/runtime, or any organization's production performance. Abstract not re-opened in this run (arxiv.org unreachable); claim restricted to well-known bibliographic content."
+  }
+]

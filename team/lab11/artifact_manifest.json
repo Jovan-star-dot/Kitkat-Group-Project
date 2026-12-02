@@ -1,0 +1,149 @@
+[
+  {
+    "case": "case_a_customer_service_ai",
+    "agent": "landscape_agent",
+    "response": "responses/case_a_customer_service_ai/landscape_agent.json",
+    "sha256": "6f430b23d157cbea7fdf9d15433cdc0770d6f59215398f1acebddf0743694162",
+    "packet_sha256": "88219e9e86f84fdc0394fd54a9aa9ae1ff1c88c1f82971d7c666148cb95567bc"
+  },
+  {
+    "case": "case_a_customer_service_ai",
+    "agent": "creation_agent",
+    "response": "responses/case_a_customer_service_ai/creation_agent.json",
+    "sha256": "17a4a9e578f7c9f47bdc9b28d199ddec0d4fdfd878566ed4ccc1ceb62babf022",
+    "packet_sha256": "998f4bcd833c618779f2c7d1d1af2cece0db4f0a00d42220f4bac8802760bc66"
+  },
+  {
+    "case": "case_a_customer_service_ai",
+    "agent": "innovation_classification_agent",
+    "response": "responses/case_a_customer_service_ai/innovation_classification_agent.json",
+    "sha256": "40c79a818a41b614bf742d90a4cd6171da07fc4840b370006833112fa37f74f1",
+    "packet_sha256": "372fdfd414205021cbdcb66a29f110f99b7c3ea81f4ccea1cb6b6aa5a2b141f9"
+  },
+  {
+    "case": "case_a_customer_service_ai",
+    "agent": "promethean_classification_agent",
+    "response": "responses/case_a_customer_service_ai/promethean_classification_agent.json",
+    "sha256": "02ee9f7f137f197ef21772d11fc4f758a92d47c6c1106cf52e021a2419da3aee",
+    "packet_sha256": "9a110d5ec272c081c26c3d6dcd97dfd0a14139a1f2a7dd85e44d904afac49942"
+  },
+  {
+    "case": "case_a_customer_service_ai",
+    "agent": "diffusion_agent",
+    "response": "responses/case_a_customer_service_ai/diffusion_agent.json",
+    "sha256": "9a63b98838ace0752db5ea1295566fbc6ae8512076916cc99a0fbd0b1e5fadf3",
+    "packet_sha256": "f83812476933aa6dcb1cb036650d592038b30510a53877784456ffa7c451ea06"
+  },
+  {
+    "case": "case_a_customer_service_ai",
+    "agent": "organizational_adoption_agent",
+    "response": "responses/case_a_customer_service_ai/organizational_adoption_agent.json",
+    "sha256": "82cee3a5513fc4151439385a691992a590ee93be2891a350f78c8c57ce254617",
+    "packet_sha256": "1ebb0ddcd8004666239b25fa43a65388a2440749c7bc6d5de142ebc336e32353"
+  },
+  {
+    "case": "case_a_customer_service_ai",
+    "agent": "adoption_agent",
+    "response": "responses/case_a_customer_service_ai/adoption_agent.json",
+    "sha256": "0a5453d6385dcfdad9678b3104bc30217b21d7d8f07eccea081daa2b8beed3f7",
+    "packet_sha256": "f960acf092991ecbcfc8a9ff22e9f4c6fd9034a75e9ac0c8d45483c342bd5e87"
+  },
+  {
+    "case": "case_b_humanoid_robotics",
+    "agent": "landscape_agent",
+    "response": "responses/case_b_humanoid_robotics/landscape_agent.json",
+    "sha256": "83404a6ab4a0b01cf7f501276d7dca4276879ba2212d5a6e0081add6daa4ca4b",
+    "packet_sha256": "b64ce64d3efa54e5b19c65cbc4993eb2bb46524cc2cf2518ffbb9e03c3a99ce5"
+  },
+  {
+    "case": "case_b_humanoid_robotics",
+    "agent": "creation_agent",
+    "response": "responses/case_b_humanoid_robotics/creation_agent.json",
+    "sha256": "a1809282de893b3a3a114517275bd9e27c680676fe49f1ee837115f067b97782",
+    "packet_sha256": "58e1e99c5b020bd029f0779fdaa587ca4893147f36e6ceceaa0d8a6f2f830fd0"
+  },
+  {
+    "case": "case_b_humanoid_robotics",
+    "agent": "innovation_classification_agent",
+    "response": "responses/case_b_humanoid_robotics/innovation_classification_agent.json",
+    "sha256": "4d6143a1ea639fb83e96f63568587dcd5a85536b1e65b05421209826ba3e8db4",
+    "packet_sha256": "c220b168b827ee0d2cb9dd69c75a2b8c78a879d0e1caaacd65868b8fa27bbd36"
+  },
+  {
+    "case": "case_b_humanoid_robotics",
+    "agent": "promethean_classification_agent",
+    "response": "responses/case_b_humanoid_robotics/promethean_classification_agent.json",
+    "sha256": "0e8aa0162945a317dd86f5a5b013a8feefeca000bbe4f9437fc1b129a4bb5bfb",
+    "packet_sha256": "bba0a0d15d19fc889ff707a1c2b27ccdc231bfdeac34a019e6f6e649c7f14825"
+  },
+  {
+    "case": "case_b_humanoid_robotics",
+    "agent": "diffusion_agent",
+    "response": "responses/case_b_humanoid_robotics/diffusion_agent.json",
+    "sha256": "23f3b97719fca0566f45c5d16974d0128b6d936bc7aa9cee3dc1e210c95f6e20",
+    "packet_sha256": "0d36e59de0cc5a257073007b11c166fadd53080d3bc9d3203f5b1552296c2c72"
+  },
+  {
+    "case": "case_b_humanoid_robotics",
+    "agent": "organizational_adoption_agent",
+    "response": "responses/case_b_humanoid_robotics/organizational_adoption_agent.json",
+    "sha256": "0dce1777386e4babfb04f9d59af54b42e3646b678ceec7031dab331f1a74e855",
+    "packet_sha256": "031b175324958c2d8a3436b4b17e2ccbbbff4b70430cfd5fd09ed3667ad3c149"
+  },
+  {
+    "case": "case_b_humanoid_robotics",
+    "agent": "adoption_agent",
+    "response": "responses/case_b_humanoid_robotics/adoption_agent.json",
+    "sha256": "c43f2f2eee533019f415f929e18077f99b50ecd73135f36948d53d5c635c9dfa",
+    "packet_sha256": "8f5634270ad0aa22027006181865c3f4012335964fd2e93aa148916d54479770"
+  },
+  {
+    "case": "case_c_quantum_computing",
+    "agent": "landscape_agent",
+    "response": "responses/case_c_quantum_computing/landscape_agent.json",
+    "sha256": "b189e74acf9b928a26253b8dd2c0c198cdbc5f99f48309301869cd2593b10297",
+    "packet_sha256": "e533058ce7342f852b1d1da2526c24a077b4cbca7259dd3c16cceb7bba854a22"
+  },
+  {
+    "case": "case_c_quantum_computing",
+    "agent": "creation_agent",
+    "response": "responses/case_c_quantum_computing/creation_agent.json",
+    "sha256": "bd72c119721971758e02480286ca189c4e98546c64b8c2ba079fbcce32fee9de",
+    "packet_sha256": "d454153fc3607b747a1291583911f9b5395b84ce52ce763b3403a9d4b7813ef7"
+  },
+  {
+    "case": "case_c_quantum_computing",
+    "agent": "innovation_classification_agent",
+    "response": "responses/case_c_quantum_computing/innovation_classification_agent.json",
+    "sha256": "a9eb701b2e790d6100440730f30f64f4c2f5c370c6ab2337c04dc50a8364827f",
+    "packet_sha256": "b514e29e8994677489c2616490c321448e8519abc35bb8880f2c61f2f3151a6a"
+  },
+  {
+    "case": "case_c_quantum_computing",
+    "agent": "promethean_classification_agent",
+    "response": "responses/case_c_quantum_computing/promethean_classification_agent.json",
+    "sha256": "7044675c8d139f5915ce24604fc7e75b5f4c2e26a194a1910d663735388b67b5",
+    "packet_sha256": "22e74342ea0cbbb6ea32d385e600edada92119643da0c155b4ae84724145dc3c"
+  },
+  {
+    "case": "case_c_quantum_computing",
+    "agent": "diffusion_agent",
+    "response": "responses/case_c_quantum_computing/diffusion_agent.json",
+    "sha256": "e371a5f269197684fa4381458cef413004422c2a9f452eacf4b83e1f6a537311",
+    "packet_sha256": "19216b5732eb82360db588372ddc03f8d525306acb09edd6a5274b8d9577c304"
+  },
+  {
+    "case": "case_c_quantum_computing",
+    "agent": "organizational_adoption_agent",
+    "response": "responses/case_c_quantum_computing/organizational_adoption_agent.json",
+    "sha256": "2fba58478421f9602ec236b204ff456d73627fa463458e9308c52862594a3f6a",
+    "packet_sha256": "9a8c55ac2ee03134c81de5026007dd2064eb0d94c16ec706552071bdc82d99bf"
+  },
+  {
+    "case": "case_c_quantum_computing",
+    "agent": "adoption_agent",
+    "response": "responses/case_c_quantum_computing/adoption_agent.json",
+    "sha256": "8879e3ac42d722529200ca42b6bad3bddbfa10e6e4933c96a83f7cf06eed8357",
+    "packet_sha256": "ba38464058df7ff0a98aec3d38455e2d8873a4495875a717883a744bb58e0a79"
+  }
+]
