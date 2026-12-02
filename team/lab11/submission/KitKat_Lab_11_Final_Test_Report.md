@@ -2,7 +2,7 @@
 
 **Candidate:** KitKat seven-specialist mixture, 1.0-rc1-scope1
 **Base scaffold commit:** 0121fe39442b52457697cbe43b23437ce788389f (branch `claude/magical-ritchie-0bnaiu`); specialist instructions are unchanged from dc69b60
-**Run date:** December 2, 2026 (UTC)
+**Run times:** base run 8:28–8:38 PM ET, December 1, 2026, during the scheduled 8:00–9:05 PM ET workshop; context-contrast run 10:06–10:16 PM ET, December 1, after the workshop
 **Evidence bundle:** `KitKat_Lab_11_Evidence.zip`
 **Disposition:** **Team-accepted unanimously by all five members (10:30 PM Eastern, December 1, 2026)** as a restricted classroom demonstration, including the context-contrast test and Case B's "Defer" label. This is not a production-readiness claim. See `acceptance_record.md`.
 
@@ -67,7 +67,7 @@ Each contrast changes only `capabilities_constraints` and a contrast note in `ad
 | Failure/fallback | **Partial** | Malformed-output rejection shown. Timeouts, retry exhaustion and adversarial injection were not tested in this run. |
 | Human authority | **Advisory boundary retained** | No operations performed; deployed enforcement untested |
 | Usability | **Team-approved, with preserved weakness** | Organizational Adoption outputs remain long, and some evidence requests are broad |
-| In-class production rule | **Unverified** | Full team attendance is recorded for the approval meeting. The run timestamps (8:26–10:17 PM ET, December 1) do not by themselves show these were the scheduled workshop runs. |
+| In-class production rule | **Partially met** | Scheduled workshop: 8:00–9:05 PM ET, December 1. The full base run (21 specialist runs) executed inside it, 8:28–8:38 PM ET. The context-contrast run executed afterward, 10:06–10:16 PM ET. If the rule requires two runs during the workshop, only one complete run qualifies. |
 | Final team acceptance | **Team-approved, unanimous** (10:30 PM ET, December 1, 2026) | All five members attended and approved: Jovan Diaz, Jie Zhu, Karoline He, Muhammad Arsy Uber, Raphael Hernando |
 
 ## 6. Limitations
