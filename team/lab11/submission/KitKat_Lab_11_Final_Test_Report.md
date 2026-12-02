@@ -4,7 +4,7 @@
 **Base scaffold commit:** 0121fe39442b52457697cbe43b23437ce788389f (branch `claude/magical-ritchie-0bnaiu`); specialist instructions are unchanged from dc69b60
 **Run date:** December 2, 2026 (UTC)
 **Evidence bundle:** `KitKat_Lab_11_Evidence.zip`
-**Disposition:** **Team-accepted (December 2, 2026)** as a restricted classroom demonstration, including the context-contrast test and Case B's "Defer" label. This is not a production-readiness claim. See `acceptance_record.md`.
+**Disposition:** **Team-accepted unanimously by all five members (10:30 PM Eastern, December 1, 2026)** as a restricted classroom demonstration, including the context-contrast test and Case B's "Defer" label. This is not a production-readiness claim. See `acceptance_record.md`.
 
 ## 1. What was executed
 
@@ -61,14 +61,14 @@ Each contrast changes only `capabilities_constraints` and a contrast note in `ad
 |---|---|---|
 | Schema and identities | **Pass** (artifact checks) | 42 valid structured outputs; seven roles per context |
 | Scoped case decisions | **Team-approved** (5 of 6 match exactly; the team accepted B's "Defer" label) | Different, context-appropriate recommendations under isolated dispatch |
-| Context consistency | **Team-approved** (December 2, 2026) | Fresh full contrast chains; actions moved in the expected direction; general classifications stable. Single run per context, so no repeated-sampling variance is measured. |
+| Context consistency | **Team-approved** (10:30 PM ET, December 1, 2026) | Fresh full contrast chains; actions moved in the expected direction; general classifications stable. Single run per context, so no repeated-sampling variance is measured. |
 | Evidence quality | **Partial** | Three historical research sources, cited with conservative bibliographic claims. They were not re-opened in this run because arxiv.org was blocked by the environment's network policy. No contemporary market evidence was used. |
 | Conflict and synthesis | **Team-approved** | Readiness conditions and abstentions preserved; no independent human reviewer |
 | Failure/fallback | **Partial** | Malformed-output rejection shown. Timeouts, retry exhaustion and adversarial injection were not tested in this run. |
 | Human authority | **Advisory boundary retained** | No operations performed; deployed enforcement untested |
 | Usability | **Team-approved, with preserved weakness** | Organizational Adoption outputs remain long, and some evidence requests are broad |
-| In-class production rule | **Unverified** | Timestamps do not prove runs occurred during the scheduled workshop |
-| Final team acceptance | **Team-approved** (December 2, 2026) | Full Lab 11 acceptance reported in session; individual reviewers were not recorded |
+| In-class production rule | **Unverified** | Full team attendance is recorded for the approval meeting. The run timestamps (8:26–10:17 PM ET, December 1) do not by themselves show these were the scheduled workshop runs. |
+| Final team acceptance | **Team-approved, unanimous** (10:30 PM ET, December 1, 2026) | All five members attended and approved: Jovan Diaz, Jie Zhu, Karoline He, Muhammad Arsy Uber, Raphael Hernando |
 
 ## 6. Limitations
 1. **One model family.** All 42 subagents ran on the same underlying model family. That makes this isolated-context testing, not independent cross-model or human review. Serving-model version and sampling settings are not recorded in the artifacts.
