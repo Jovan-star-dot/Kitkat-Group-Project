@@ -4,7 +4,7 @@
 **Base scaffold commit:** 0121fe39442b52457697cbe43b23437ce788389f (branch `claude/magical-ritchie-0bnaiu`); specialist instructions are unchanged from dc69b60
 **Run date:** December 2, 2026 (UTC)
 **Evidence bundle:** `KitKat_Lab_11_Evidence.zip`
-**Disposition:** Restricted classroom demonstration candidate. The context-contrast test is **team-approved (December 2, 2026)**; the remaining acceptance items are still open (see `acceptance_record.md`).
+**Disposition:** **Team-accepted (December 2, 2026)** as a restricted classroom demonstration, including the context-contrast test and Case B's "Defer" label. This is not a production-readiness claim. See `acceptance_record.md`.
 
 ## 1. What was executed
 
@@ -27,7 +27,7 @@ This is a documented preflight limitation, not an observed model failure.
 | Case | Predefined expectation | Readiness (Org. Adoption) | Adoption action | Assessment |
 |---|---|---|---|---|
 | **A**: Customer-service AI, live pilot | Keep the opportunity open but block an unconditional live pilot while operating ownership is absent | Not ready to proceed yet | **Defer.** Decisive factor: explicitly absent operating ownership. Fixed lookup/templates stay as the baseline. The next category, once prerequisites close, would be a bounded experiment. | **Matches** |
-| **B**: Humanoid robot, closed-lab PoC | Consider a technical PoC only within the safe closed-lab permissions and resources | Build readiness first (P0: accepted stop/operation owner; written task procedures) | **Defer live robot motion.** A PoC is named as the correct activity type, and non-motion preparation can proceed. | **Partial match.** Execution clearance is withheld, as expected. The label is *Defer* rather than *Conduct a PoC, conditionally*, because the fixture lists stop responsibility as undocumented and the Adoption policy treats missing facts as failed conditions. The team should decide which label it prefers. |
+| **B**: Humanoid robot, closed-lab PoC | Consider a technical PoC only within the safe closed-lab permissions and resources | Build readiness first (P0: accepted stop/operation owner; written task procedures) | **Defer live robot motion.** A PoC is named as the correct activity type, and non-motion preparation can proceed. | **Partial match, accepted by the team.** Execution clearance is withheld, as expected. The label is *Defer* rather than *Conduct a PoC, conditionally*, because the fixture lists stop responsibility as undocumented and the Adoption policy treats missing facts as failed conditions. The team accepted *Defer*. |
 | **C**: Quantum, routine replacement | Do not recommend routine replacement on speed/cost grounds when quality matches but time and cost are worse | Not ready to proceed yet | **Reject for the present**, scoped to the routine replacement. Classical calculation is retained, and quantum research is explicitly not rejected. | **Matches** |
 
 ## 3. Context-contrast reruns (fresh, full seven-specialist chains)
@@ -60,15 +60,15 @@ Each contrast changes only `capabilities_constraints` and a contrast note in `ad
 | Criterion | Status | What the evidence establishes |
 |---|---|---|
 | Schema and identities | **Pass** (artifact checks) | 42 valid structured outputs; seven roles per context |
-| Scoped case decisions | **Demonstrated** (5 of 6 match exactly; B is a partial match) | Different, context-appropriate recommendations under isolated dispatch |
+| Scoped case decisions | **Team-approved** (5 of 6 match exactly; the team accepted B's "Defer" label) | Different, context-appropriate recommendations under isolated dispatch |
 | Context consistency | **Team-approved** (December 2, 2026) | Fresh full contrast chains; actions moved in the expected direction; general classifications stable. Single run per context, so no repeated-sampling variance is measured. |
 | Evidence quality | **Partial** | Three historical research sources, cited with conservative bibliographic claims. They were not re-opened in this run because arxiv.org was blocked by the environment's network policy. No contemporary market evidence was used. |
-| Conflict and synthesis | **Demonstrated, with limits** | Readiness conditions and abstentions preserved; no independent human reviewer |
+| Conflict and synthesis | **Team-approved** | Readiness conditions and abstentions preserved; no independent human reviewer |
 | Failure/fallback | **Partial** | Malformed-output rejection shown. Timeouts, retry exhaustion and adversarial injection were not tested in this run. |
 | Human authority | **Advisory boundary retained** | No operations performed; deployed enforcement untested |
-| Usability | **Pending team review** | Organizational Adoption outputs remain long, and some evidence requests are broad |
+| Usability | **Team-approved, with preserved weakness** | Organizational Adoption outputs remain long, and some evidence requests are broad |
 | In-class production rule | **Unverified** | Timestamps do not prove runs occurred during the scheduled workshop |
-| Final team acceptance | **Pending** | The team approved the contrast test only. Base-case results, the Case B label and usability still need team decisions; individual reviewers were not recorded. |
+| Final team acceptance | **Team-approved** (December 2, 2026) | Full Lab 11 acceptance reported in session; individual reviewers were not recorded |
 
 ## 6. Limitations
 1. **One model family.** All 42 subagents ran on the same underlying model family. That makes this isolated-context testing, not independent cross-model or human review. Serving-model version and sampling settings are not recorded in the artifacts.
@@ -94,6 +94,6 @@ Each contrast changes only `capabilities_constraints` and a contrast note in `ad
 | `logs/packet_build.txt` | Instruction hashes for each packet |
 | `artifact_manifest.json` | SHA-256 of every response and packet |
 | `execution_provenance.json` | How the run was executed |
-| `acceptance_record.md` | Team approval of the contrast test and the items still open |
+| `acceptance_record.md` | Team acceptance record |
 | `source_register.json` | Source register |
 | `build_packet.py`, `run_checks.py`, `contrast_stability.py` | Scripts |
