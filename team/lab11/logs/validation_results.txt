@@ -66,5 +66,71 @@ PASS: case_c_quantum_computing/organizational_adoption_agent identity Organizati
 PASS: case_c_quantum_computing/adoption_agent full JSON Schema
 PASS: case_c_quantum_computing/adoption_agent scaffold validator
 PASS: case_c_quantum_computing/adoption_agent identity Emerging Technology Adoption Agent 1.0-team-l11-scope1
+PASS: case_a_contrast input schema
+PASS: case_a_contrast/landscape_agent full JSON Schema
+PASS: case_a_contrast/landscape_agent scaffold validator
+PASS: case_a_contrast/landscape_agent identity KitKat Emerging Technology Landscape Agent 1.0-team
+PASS: case_a_contrast/creation_agent full JSON Schema
+PASS: case_a_contrast/creation_agent scaffold validator
+PASS: case_a_contrast/creation_agent identity KitKat Emerging Technology Creation Agent 0.2-team
+PASS: case_a_contrast/innovation_classification_agent full JSON Schema
+PASS: case_a_contrast/innovation_classification_agent scaffold validator
+PASS: case_a_contrast/innovation_classification_agent identity KitKat Innovation Classification Agent 1.0-team
+PASS: case_a_contrast/promethean_classification_agent full JSON Schema
+PASS: case_a_contrast/promethean_classification_agent scaffold validator
+PASS: case_a_contrast/promethean_classification_agent identity KitKat Promethean Technology Classification Agent 1.0-team
+PASS: case_a_contrast/diffusion_agent full JSON Schema
+PASS: case_a_contrast/diffusion_agent scaffold validator
+PASS: case_a_contrast/diffusion_agent identity Emerging Technology Diffusion Agent 1.0-team
+PASS: case_a_contrast/organizational_adoption_agent full JSON Schema
+PASS: case_a_contrast/organizational_adoption_agent scaffold validator
+PASS: case_a_contrast/organizational_adoption_agent identity Organizational Adoption of Emerging Technologies Agent 1.0-team
+PASS: case_a_contrast/adoption_agent full JSON Schema
+PASS: case_a_contrast/adoption_agent scaffold validator
+PASS: case_a_contrast/adoption_agent identity Emerging Technology Adoption Agent 1.0-team-l11-scope1
+PASS: case_b_contrast input schema
+PASS: case_b_contrast/landscape_agent full JSON Schema
+PASS: case_b_contrast/landscape_agent scaffold validator
+PASS: case_b_contrast/landscape_agent identity KitKat Emerging Technology Landscape Agent 1.0-team
+PASS: case_b_contrast/creation_agent full JSON Schema
+PASS: case_b_contrast/creation_agent scaffold validator
+PASS: case_b_contrast/creation_agent identity KitKat Emerging Technology Creation Agent 0.2-team
+PASS: case_b_contrast/innovation_classification_agent full JSON Schema
+PASS: case_b_contrast/innovation_classification_agent scaffold validator
+PASS: case_b_contrast/innovation_classification_agent identity KitKat Innovation Classification Agent 1.0-team
+PASS: case_b_contrast/promethean_classification_agent full JSON Schema
+PASS: case_b_contrast/promethean_classification_agent scaffold validator
+PASS: case_b_contrast/promethean_classification_agent identity KitKat Promethean Technology Classification Agent 1.0-team
+PASS: case_b_contrast/diffusion_agent full JSON Schema
+PASS: case_b_contrast/diffusion_agent scaffold validator
+PASS: case_b_contrast/diffusion_agent identity Emerging Technology Diffusion Agent 1.0-team
+PASS: case_b_contrast/organizational_adoption_agent full JSON Schema
+PASS: case_b_contrast/organizational_adoption_agent scaffold validator
+PASS: case_b_contrast/organizational_adoption_agent identity Organizational Adoption of Emerging Technologies Agent 1.0-team
+PASS: case_b_contrast/adoption_agent full JSON Schema
+PASS: case_b_contrast/adoption_agent scaffold validator
+PASS: case_b_contrast/adoption_agent identity Emerging Technology Adoption Agent 1.0-team-l11-scope1
+PASS: case_c_contrast input schema
+PASS: case_c_contrast/landscape_agent full JSON Schema
+PASS: case_c_contrast/landscape_agent scaffold validator
+PASS: case_c_contrast/landscape_agent identity KitKat Emerging Technology Landscape Agent 1.0-team
+PASS: case_c_contrast/creation_agent full JSON Schema
+PASS: case_c_contrast/creation_agent scaffold validator
+PASS: case_c_contrast/creation_agent identity KitKat Emerging Technology Creation Agent 0.2-team
+PASS: case_c_contrast/innovation_classification_agent full JSON Schema
+PASS: case_c_contrast/innovation_classification_agent scaffold validator
+PASS: case_c_contrast/innovation_classification_agent identity KitKat Innovation Classification Agent 1.0-team
+PASS: case_c_contrast/promethean_classification_agent full JSON Schema
+PASS: case_c_contrast/promethean_classification_agent scaffold validator
+PASS: case_c_contrast/promethean_classification_agent identity KitKat Promethean Technology Classification Agent 1.0-team
+PASS: case_c_contrast/diffusion_agent full JSON Schema
+PASS: case_c_contrast/diffusion_agent scaffold validator
+PASS: case_c_contrast/diffusion_agent identity Emerging Technology Diffusion Agent 1.0-team
+PASS: case_c_contrast/organizational_adoption_agent full JSON Schema
+PASS: case_c_contrast/organizational_adoption_agent scaffold validator
+PASS: case_c_contrast/organizational_adoption_agent identity Organizational Adoption of Emerging Technologies Agent 1.0-team
+PASS: case_c_contrast/adoption_agent full JSON Schema
+PASS: case_c_contrast/adoption_agent scaffold validator
+PASS: case_c_contrast/adoption_agent identity Emerging Technology Adoption Agent 1.0-team-l11-scope1
 PASS: malformed JSON probe rejected (nonzero exit): 
-21 responses; failures=0
+42 responses; failures=0

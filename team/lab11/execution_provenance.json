@@ -1,7 +1,7 @@
 {
   "run_date_utc": "2026-12-02",
   "executor": "Claude Code cloud session; each specialist dispatched as a separate subagent with fresh context",
-  "dispatch": "21 isolated subagent invocations, fixed order Landscape, Creation, Innovation, Promethean, Diffusion, Organizational Adoption, Adoption; three cases run in parallel per stage",
+  "dispatch": "42 isolated subagent invocations: 3 base cases + 3 context contrasts, each a fresh full seven-specialist run in fixed order (Landscape, Creation, Innovation, Promethean, Diffusion, Organizational Adoption, Adoption); cases run in parallel per stage. No upstream outputs reused between base and contrast.",
   "isolation_instructions": "Each subagent was told to read only its packet file, not other repository/upload files, and not to use web tools. Compliance was instructed, not technically enforced.",
   "expected_outcomes_visible_to_specialists": false,
   "prior_findings_handoff": "Selected fields of earlier specialists' saved outputs embedded in later packets (build_packet.py CARRY list)",
@@ -13,5 +13,10 @@
     "effective_sha256": "992fa63fda862ec7cf5d073ed5103ce8682831281b96c3f349b006badeb00865",
     "version": "1.0-team-l11-scope1"
   },
-  "no_systems_connected": true
+  "no_systems_connected": true,
+  "contrasts": {
+    "case_a_contrast": "accepted operating ownership, rehearsed controls, live-record permission, pilot budget/reviewer capacity, documented baseline",
+    "case_b_contrast": "research-safety test approval withdrawn",
+    "case_c_contrast": "improved research capacity: trained staff, benchmark data-handling approval, general exploratory budget"
+  }
 }

@@ -5,7 +5,7 @@ import json, subprocess, sys, hashlib
 from jsonschema import Draft202012Validator
 HERE=Path(__file__).resolve().parent; SC=HERE.parents[1]/'MASY1800_ET_Agent_Scaffold_v1_0'
 ORDER=['landscape_agent','creation_agent','innovation_classification_agent','promethean_classification_agent','diffusion_agent','organizational_adoption_agent','adoption_agent']
-CASES=['case_a_customer_service_ai','case_b_humanoid_robotics','case_c_quantum_computing']
+CASES=['case_a_customer_service_ai','case_b_humanoid_robotics','case_c_quantum_computing','case_a_contrast','case_b_contrast','case_c_contrast']
 out_v=Draft202012Validator(json.loads((SC/'core/output_schema.json').read_text()))
 in_v=Draft202012Validator(json.loads((SC/'core/input_schema.json').read_text()))
 fails=0; manifest=[]
